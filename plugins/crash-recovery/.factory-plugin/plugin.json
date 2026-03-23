@@ -1,0 +1,9 @@
+{
+  "name": "crash-recovery",
+  "description": "Logs session IDs when Droid exits unexpectedly and surfaces them on next startup.",
+  "version": "1.0.0",
+  "author": {
+    "name": "jwharrow"
+  },
+  "repository": "https://github.com/jwharrow/droid-crash-recovery"
+}

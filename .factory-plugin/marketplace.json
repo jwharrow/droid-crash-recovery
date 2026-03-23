@@ -1,0 +1,15 @@
+{
+  "name": "droid-crash-recovery",
+  "description": "Detects and logs interrupted Droid sessions so you can resume after a crash or restart.",
+  "owner": {
+    "name": "jwharrow"
+  },
+  "plugins": [
+    {
+      "name": "crash-recovery",
+      "description": "Logs session IDs when Droid exits unexpectedly and surfaces them on next startup.",
+      "source": "./plugins/crash-recovery",
+      "category": "productivity"
+    }
+  ]
+}
